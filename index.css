@@ -1,0 +1,20 @@
+h1{
+    text-align: center;
+}
+h1 span{
+    color: rgb(69, 235, 69);
+}
+.cr7{
+    width: 33%;
+    text-align: center;
+    display: inline-block;
+}
+.cr7 img{
+    width: 100%;
+}
+.cr7 button{
+    background-color: transparent;
+    border: 2px solid #9abaff;
+    border-radius: 50px;
+    padding: 10px 15px;
+}
